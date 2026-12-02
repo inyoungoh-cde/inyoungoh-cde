@@ -26,4 +26,4 @@ My broader interests lie in geometric representations that remain useful across 
 
 3D Computer Vision · Geometric Learning · Point Clouds · 3D Reconstruction · Spatial Perception
 
-**Elsewhere:** [Homepage](https://inyoungoh-cde.github.io/) · [Google Scholar](https://scholar.google.co.kr/citations?hl=en&user=e3h5YtAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/iyohcde/)
+**Elsewhere:** [Homepage](https://inyoungoh-cde.github.io/) · [Google Scholar](https://scholar.google.co.kr/citations?hl=en&user=e3h5YtAAAAAJ&view_op=list_works&sortby=pubdate) · [LinkedIn](https://www.linkedin.com/in/iyohcde/)
